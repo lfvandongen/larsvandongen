@@ -10,6 +10,6 @@ if (!$slugs || !function_exists('risyn_categories')) {
     return;
 }
 ?>
-<section class="row risyn project-categories">
+<section class="<?php echo esc_attr(trim('row risyn project-categories ' . get_field('bgcolor'))); ?>">
     <?php risyn_categories(['include' => implode(',', $slugs), 'type' => get_field('category_type') ?: 'photo']); ?>
 </section>

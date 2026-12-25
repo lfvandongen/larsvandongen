@@ -50,3 +50,8 @@
         }
     }
 }
+
+/* Category labels are white on their picture, as on the site. */
+.risyn-gallery-card .risyn-gallery-card-title {
+    color: var(--risyn-color5);
+}

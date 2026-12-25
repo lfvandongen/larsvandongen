@@ -1,0 +1,42 @@
+.row.risyn.price-grid {
+    & .title-group {
+        margin-bottom: 25px;
+    }
+
+    & .price-group {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+
+        @media screen and (max-width: 767.98px) {
+            grid-template-columns: minmax(0, 1fr);
+        }
+    }
+
+    & .block.price {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 30px;
+        border: 1px solid var(--risyn-color-text);
+        background-color: var(--risyn-color-background);
+
+        & .amount {
+            margin-top: auto;
+            padding: 15px 0 10px;
+
+            & strong {
+                font-size: 24px;
+            }
+
+            & span {
+                font-size: 14px;
+            }
+        }
+
+        & .risyn-btn {
+            border: 1px solid var(--risyn-color-text);
+        }
+    }
+}

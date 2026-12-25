@@ -35,7 +35,7 @@
 main {
     display: flex;
     flex-direction: column;
-    gap: 30px;
+    /* gap: 30px; */
 
     @media screen and (min-width: 768px) {
         min-height: 50vh;
@@ -172,5 +172,31 @@ main .row .row-container,
 .risyn-gallery .row-container {
     @media screen and (max-width: 767.98px) {
         padding: 0 min(3.82vw, 55px);
+    }
+}
+
+body {
+    background-color: var(--risyn-color-background);
+}
+
+/* Rows with a background color: inner space, and parts that need their own colors. */
+.row.risyn[class*="has-bg-"] {
+    & .row-container {
+        padding: 30px;
+    }
+
+    &:is(.project-categories, .image-showcase-bg) {
+        padding: 30px;
+    }
+
+    & :is(input:not([type="submit"]), textarea, select) {
+        border: 1px solid var(--risyn-color-text);
+        background-color: var(--risyn-color-background);
+    }
+
+    /* Picture cards keep black overlays and white labels. */
+    & [class*="risyn-gallery"] {
+        --risyn-color-text: var(--risyn-color4);
+        --risyn-color-background: var(--risyn-color5);
     }
 }
