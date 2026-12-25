@@ -1,0 +1,50 @@
+footer .row.footer {
+    opacity: 0;
+
+    &.visible {
+        opacity: 1;
+    }
+
+    &.row1 {
+        padding: min(9.64vh, 80px) 0 20px;
+
+        @media screen and (max-width: 480px) {
+            padding: 20px 0;
+        }
+
+        & .row-container .blocks-container .blocks-group.text-group {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+
+            @media screen and (max-width: 480px) {
+                flex-direction: column;
+                gap: 5px;
+
+                & * {
+                    text-align: center;
+                }
+            }
+
+            & .block * {
+                color: var(--risyn-color-text);
+            }
+
+            & .block.logo {
+                display: flex;
+                width: 125px;
+
+                @media screen and (max-width: 768px) {
+                    display: none;
+                }
+
+                & img {
+                    height: 100%;
+                    width: 100%;
+                    object-fit: contain;
+                }
+            }
+        }
+    }
+}

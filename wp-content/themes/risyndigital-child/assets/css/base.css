@@ -1,0 +1,27 @@
+body.wp-theme-risyndigital {
+    overflow-x: hidden;
+    margin: 0;
+    padding-top: min(9.64vh, 80px);
+    box-sizing: border-box;
+
+    @media screen and (max-width: 768px) {
+        padding-top: 40px;
+    }
+
+    & img {
+        color: transparent;
+    }
+}
+
+.risyn-skip {
+    position: absolute;
+    left: -100vw;
+
+    &:focus {
+        left: 10px;
+        top: 10px;
+        z-index: 100;
+        padding: 10px;
+        background: var(--risyn-color-background);
+    }
+}

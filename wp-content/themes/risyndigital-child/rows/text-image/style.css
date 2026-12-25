@@ -1,0 +1,40 @@
+.row.risyn.text-image .row-container .blocks-container {
+    display: flex;
+    gap: 40px;
+
+    @media screen and (max-width: 1440px) {
+        flex-direction: column-reverse;
+        gap: 80px;
+    }
+
+    @media screen and (max-width: 768px) {
+        gap: 40px;
+    }
+
+    & .blocks-group.image-group .block.image {
+        display: flex;
+
+        @media screen and (max-width: 1440px) {
+            justify-content: center;
+        }
+
+        & img {
+            height: 400px;
+            width: auto;
+            aspect-ratio: 0.8;
+            object-fit: cover;
+        }
+    }
+
+    & .blocks-group.text-group {
+        width: calc(100% - 30%);
+
+        &:only-child {
+            width: 100%;
+        }
+
+        @media screen and (max-width: 1440px) {
+            width: 100%;
+        }
+    }
+}

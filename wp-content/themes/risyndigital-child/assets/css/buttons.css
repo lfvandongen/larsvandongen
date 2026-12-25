@@ -1,0 +1,33 @@
+.block.button-repeater {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.risyn-btn {
+    transition: 0.3s all ease;
+    text-decoration: none;
+    height: fit-content;
+    width: max-content;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: break-word;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 5px 24px;
+    box-sizing: border-box;
+    text-align: center;
+    background-color: var(--risyn-color-background);
+    color: var(--risyn-color-text);
+
+    @media screen and (max-width: 480px) {
+        font-size: 14px;
+    }
+
+    &:hover {
+        cursor: pointer;
+        background-color: var(--risyn-color-text);
+        color: var(--risyn-color-background);
+    }
+}

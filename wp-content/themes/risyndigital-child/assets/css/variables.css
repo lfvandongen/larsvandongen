@@ -1,0 +1,52 @@
+/* Colors come from Theme Settings > Colors (--risyn-color1, 2, ...). Only the mapping is here. */
+:root {
+    --risyn-color-accent: var(--risyn-color1);
+    --risyn-color-dark: var(--risyn-color2);
+    --risyn-color-primary: var(--risyn-color3);
+    --risyn-color-text: var(--risyn-color4);
+    --risyn-color-background: var(--risyn-color5);
+    --risyn-color-surface: var(--risyn-color6);
+    --risyn-color-accent-dark: var(--risyn-color7);
+    --risyn-color-error: var(--risyn-color8);
+    --risyn-color-shadow: color-mix(in srgb, var(--risyn-color4) 16%, transparent);
+    --risyn-font-body: 'Avenir Next', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@font-face {
+    font-family: 'Avenir Next';
+    src: url('../fonts/Avenir-Next-Light.woff2') format('woff2');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avenir Next';
+    src: url('../fonts/Avenir-Next-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Avenir Next';
+    src: url('../fonts/Avenir-Next-Bold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Plugin galleries, in the look of this site. */
+.risyn-gallery-photos-wrap {
+    --risyn-gallery-gap: 20px;
+    --risyn-gallery-photo-height: 300px;
+}
+
+.risyn-gallery-categories-wrap,
+.risyn-gallery-projects-wrap {
+    --risyn-gallery-gap: 20px;
+    --risyn-gallery-card-height: 300px;
+    --risyn-gallery-overlay: color-mix(in srgb, var(--risyn-color-text) 30%, transparent);
+    --risyn-gallery-bg: var(--risyn-color-text);
+    --risyn-gallery-light: var(--risyn-color-background);
+}

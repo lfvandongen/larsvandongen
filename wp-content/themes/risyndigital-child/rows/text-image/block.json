@@ -1,0 +1,12 @@
+{
+    "title": "Text (+ Image)",
+    "name": "risyn/text-image",
+    "apiVersion": 2,
+    "acf": {
+        "renderCallback": "risyn_render_row",
+        "mode": "preview"
+    },
+    "supports": {
+        "align": false
+    }
+}

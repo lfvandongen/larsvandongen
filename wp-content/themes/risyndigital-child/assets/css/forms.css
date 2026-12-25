@@ -1,0 +1,67 @@
+.nf-form-cont {
+    & * {
+        font-family: var(--risyn-font-body);
+    }
+
+    & .nf-field-label * {
+        font-weight: 400;
+    }
+
+    & .ninja-forms-req-symbol {
+        color: var(--risyn-color-text);
+    }
+
+    & :is(.nf-form-title, .nf-form-fields-required) {
+        display: none;
+    }
+
+    & .nf-error-msg {
+        color: var(--risyn-color-error) !important;
+    }
+
+    & .nf-error.field-wrap .nf-field-element {
+        &::after {
+            background-color: var(--risyn-color-error) !important;
+        }
+
+        & * {
+            border-color: var(--risyn-color-error) !important;
+        }
+    }
+
+    & .field-wrap:not(.submit-wrap) :is(input, textarea) {
+        padding: 6px;
+        box-sizing: border-box;
+        color: var(--risyn-color-text) !important;
+        font-size: 16px;
+    }
+
+    & .field-wrap.textarea-wrap .nf-field-element::after {
+        content: unset;
+    }
+
+    & .field-wrap.submit-wrap input {
+        transition: 0.3s all ease;
+        text-decoration: none;
+        height: fit-content;
+        width: fit-content;
+        font-size: 16px;
+        font-weight: 600;
+        padding: 5px 24px;
+        border: 1px solid var(--risyn-color-text);
+        box-sizing: border-box;
+        text-align: center;
+        background-color: var(--risyn-color-background);
+        color: var(--risyn-color-text) !important;
+
+        @media screen and (max-width: 480px) {
+            font-size: 14px;
+        }
+
+        &:hover {
+            cursor: pointer;
+            background-color: var(--risyn-color-text);
+            color: var(--risyn-color-background) !important;
+        }
+    }
+}

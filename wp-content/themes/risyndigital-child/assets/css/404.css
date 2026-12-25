@@ -1,0 +1,11 @@
+main .row.error-page.row1 {
+    padding: 150px 0;
+
+    & .row-container .blocks-container .blocks-group.text-group {
+        align-items: center;
+
+        & * {
+            text-align: center;
+        }
+    }
+}
